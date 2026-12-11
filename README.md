@@ -1,4 +1,4 @@
-# Project Oxidion Companion App
+# Project Oxidian Companion App
 
 The Android companion to Project Oxidian for Obsidian, by Uidini: your vault's calendar, reminders and widgets on your phone. This is the free version.
 
